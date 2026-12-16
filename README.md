@@ -295,7 +295,9 @@ Raspberry Pi and linux/arm/v6 linux/arm/v7 arm64 devices are supported! See the 
 
 ## Import support
 
-Easily [import your list of websites to watch for changes in Excel .xslx file format](https://changedetection.io/tutorial/how-import-your-website-change-detection-lists-excel), or paste in lists of website URLs as plaintext. 
+To take a copy of your current watches first, see [Exporting a watch list](docs/watch-list-export.md).
+
+Easily [import your list of websites to watch for changes in Excel .xlsx file format](https://changedetection.io/tutorial/how-import-your-website-change-detection-lists-excel), or paste in lists of website URLs as plaintext.
 
 Excel import is recommended - that way you can better organise tags/groups of websites and other features.
 
